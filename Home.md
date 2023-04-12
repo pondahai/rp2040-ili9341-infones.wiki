@@ -13,7 +13,7 @@ Welcome to the rp2040-ili9341-infones wiki!
 使得rp2040的SPI時脈頻率成為主頻率的一半
 大概是62MHz
 
-然後ili9341看起來運作正常
+這樣傳輸頻率下的ili9341看起來運作正常
 這其中有個小技巧
 ili9341的內部定位畫面像素座標的方式
 是透過column以及page兩個暫存器
